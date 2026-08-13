@@ -1,0 +1,8 @@
+node_modules/
+build/
+.cache/
+dist/
+coverage/
+.nyc_output/
+*.log
+.env
