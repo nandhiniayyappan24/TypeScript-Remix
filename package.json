@@ -1,0 +1,29 @@
+{
+  "name": "typescript-remix",
+  "private": true,
+  "sideEffects": false,
+  "scripts": {
+    "build": "remix build && node tools/runToolIntegration.mjs",
+    "dev": "remix dev",
+    "start": "remix-serve build",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "tools:integrate": "node tools/runToolIntegration.mjs"
+  },
+  "dependencies": {
+    "@remix-run/node": "1.19.3",
+    "@remix-run/react": "1.19.3",
+    "@remix-run/serve": "1.19.3",
+    "isbot": "latest",
+    "react": "18.2.0",
+    "react-dom": "18.2.0"
+  },
+  "devDependencies": {
+    "@remix-run/dev": "1.19.3",
+    "@types/react": "18.2.45",
+    "@types/react-dom": "18.2.18",
+    "esbuild": "^0.17.19",
+    "typescript": "5.0.4",
+    "vitest": "1.6.0"
+  }
+}

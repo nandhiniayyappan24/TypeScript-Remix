@@ -1,0 +1,9 @@
+{
+  "name": "typescript-remix-tools",
+  "private": true,
+  "type": "module",
+  "description": "Tool integration marker package \u2014 references app + tests + all tool folders",
+  "scripts": {
+    "integrate": "node ../runToolIntegration.mjs"
+  }
+}
