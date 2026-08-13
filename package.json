@@ -3,6 +3,7 @@
   "private": true,
   "sideEffects": false,
   "scripts": {
+    "postinstall": "node tools/ensureEsbuild.cjs",
     "build": "remix build && node tools/runToolIntegration.mjs",
     "dev": "remix dev",
     "start": "remix-serve build",
