@@ -1,0 +1,9 @@
+tool: oxlint
+language: typescript
+customer_version: "4.9"
+branch: ts4.9
+project: ../../package.json
+app: ../../app
+tests: ../../tests
+tools_project: ../TypeScriptRemix.Tools/package.json
+command: "npx oxlint app tests"
