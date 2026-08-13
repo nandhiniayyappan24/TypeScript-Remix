@@ -1,0 +1,32 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "lib": [
+      "DOM",
+      "DOM.Iterable",
+      "ES2022"
+    ],
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "jsx": "react-jsx",
+    "strict": true,
+    "skipLibCheck": true,
+    "noEmit": true,
+    "esModuleInterop": true,
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "types": [
+      "vitest/globals"
+    ]
+  },
+  "include": [
+    "app/**/*",
+    "tests/**/*",
+    "tools/TypeScriptRemix.Tools/**/*"
+  ],
+  "exclude": [
+    "node_modules",
+    "build",
+    "public/build"
+  ]
+}

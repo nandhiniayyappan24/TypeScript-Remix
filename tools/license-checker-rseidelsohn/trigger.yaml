@@ -1,0 +1,9 @@
+tool: license-checker-rseidelsohn
+language: typescript
+customer_version: "5.8"
+branch: ts5.8
+project: ../../package.json
+app: ../../app
+tests: ../../tests
+tools_project: ../TypeScriptRemix.Tools/package.json
+
