@@ -1,0 +1,9 @@
+tool: reson
+language: typescript
+customer_version: "5.7"
+branch: ts5.7
+project: ../../package.json
+app: ../../app
+tests: ../../tests
+tools_project: ../TypeScriptRemix.Tools/package.json
+
